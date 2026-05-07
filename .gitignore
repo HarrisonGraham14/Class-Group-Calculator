@@ -1,0 +1,43 @@
+# Prerequisites
+*.d
+*.o
+*.obj
+*.gch
+*.pch
+
+# Compiled Binaries
+*.exe
+*.out
+*.app
+*.bin
+
+# Build directory
+/build*/
+/bin/
+/lib/
+/out/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CMakeSettings.json
+
+# IDEs
+.vscode/
+.vs/
+.idea/
+*.swp
+*.user
+
+# Dependencies
+/external/*
+!/external/CMakeLists.txt
+
+# Logs & Temp
+*.log
+*.tmp
